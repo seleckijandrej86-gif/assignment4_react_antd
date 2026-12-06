@@ -1,0 +1,208 @@
+/* Стили оформления; сетка и отступы в основном задаются средствами Ant Design. */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f2f5f8;
+  color: #222;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.site-layout {
+  min-height: 100vh;
+}
+
+.site-header {
+  height: auto;
+  line-height: normal;
+  padding-block: 16px;
+  padding-inline: 16px;
+  background: #304b6b;
+}
+
+.header-row {
+  width: 100%;
+}
+
+.brand {
+  min-width: 0;
+}
+
+.logo {
+  display: flex;
+  width: 56px;
+  height: 56px;
+  flex: 0 0 56px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #e9bd54;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 700;
+}
+
+.site-title.ant-typography {
+  margin: 0;
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+
+.site-menu.ant-menu {
+  border: 0;
+  background: transparent;
+  color: #fff;
+}
+
+.site-menu.ant-menu .ant-menu-item,
+.site-menu.ant-menu .ant-menu-submenu {
+  color: #fff;
+}
+
+.site-menu.ant-menu .ant-menu-item a {
+  color: inherit;
+}
+
+.site-menu.ant-menu .ant-menu-item-selected,
+.site-menu.ant-menu .ant-menu-item:hover {
+  color: #e9bd54 !important;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.page-content {
+  width: 100%;
+  padding-block: 16px;
+  background: #f2f5f8;
+}
+
+.content-container {
+  width: 100%;
+  max-width: 1000px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+.content-card {
+  width: 100%;
+  min-width: 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.content-card .ant-card-head-title {
+  color: #304b6b;
+  white-space: normal;
+}
+
+.link-list {
+  padding-inline-start: 22px;
+  overflow-wrap: anywhere;
+}
+
+.link-list li {
+  margin-block-end: 8px;
+}
+
+.link-list a {
+  color: #1769aa;
+}
+
+.kubsu-logo {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.image-map-fallback {
+  margin-block: 8px;
+  overflow-wrap: anywhere;
+}
+
+.contact-form {
+  width: 100%;
+  max-width: 560px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.odd-row td {
+  background: #e5edf5 !important;
+}
+
+.even-row td {
+  background: #fff4d9 !important;
+}
+
+.site-footer {
+  padding-block: 16px;
+  padding-inline: 16px;
+  background: #304b6b;
+  color: #fff;
+}
+
+.footer-container {
+  width: 100%;
+  max-width: 1000px;
+  margin-inline: auto;
+}
+
+/* Mobile First: на маленьком экране элементы занимают всю ширину. */
+@media (max-width: 767px) {
+  .site-header {
+    padding-block: 12px;
+    padding-inline: 12px;
+  }
+
+  .site-title.ant-typography {
+    font-size: 20px;
+  }
+
+  .site-menu.ant-menu-vertical {
+    border-inline-end: 0;
+  }
+
+  .site-menu.ant-menu-vertical .ant-menu-item {
+    width: 100%;
+    margin-inline: 0;
+    margin-block: 2px;
+  }
+
+  .content-container {
+    padding-inline: 12px;
+  }
+
+  .content-card .ant-card-body {
+    padding: 16px;
+  }
+
+  .site-footer {
+    padding-inline: 12px;
+  }
+}
+
+/* Планшеты и компьютеры. */
+@media (min-width: 768px) {
+  .site-header {
+    padding-inline: 24px;
+  }
+
+  .page-content {
+    padding-block: 24px;
+  }
+
+  .content-container {
+    padding-inline: 24px;
+  }
+
+  .site-footer {
+    padding-inline: 24px;
+  }
+}
